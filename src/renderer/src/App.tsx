@@ -1,12 +1,27 @@
-import { Content, RootLayout, Sidebar, DraggableTopBar } from "@/components";
+import {
+  Content,
+  RootLayout,
+  Sidebar,
+  DraggableTopBar,
+  ActionButtonRow,
+  NotePreviewList,
+  MarkdownEditor,
+  FloatingNoteTitle,
+} from "@/components";
 
 const App = () => {
   return (
     <>
       <DraggableTopBar />
       <RootLayout>
-        <Sidebar className="p-2 bg-zinc-950/80">Sidebar</Sidebar>
-        <Content className="p-2 border-l bg-zinc-950/90 border-l-white/20">Content</Content>
+        <Sidebar className="p-2 bg-zinc-950/80">
+          <ActionButtonRow className="flex justify-between" />
+          <NotePreviewList className="mt-3 space-y-1" />
+        </Sidebar>
+        <Content className="border-l bg-zinc-950/90 border-l-white/20">
+          <FloatingNoteTitle className="pt-2" />
+          <MarkdownEditor />
+        </Content>
       </RootLayout>
     </>
   );
