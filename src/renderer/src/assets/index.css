@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+
+@layer base {
+  #root {
+    /* @apply tw:h-full; */
+    height: 100%;
+  }
+
+  html,
+  body {
+    /* @apply tw:h-full */
+    height: 100%;
+
+    /* Desktop applications do not have text selections by default like web */
+    /* @apply tw:select-none; */
+    user-select: none;
+    -webkit-user-select: none;
+
+    /* This may or may not work depending upon the OS  */
+    /* @apply tw:bg-transparent; */
+    /* background-color: transparent; */
+
+    /* @apply tw:font-mono antialiased tw:text-white; */
+    font-family:
+      ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono',
+      monospace;
+    -webkit-font-smoothning: antialiased;
+    -moz-osx-font-smoothning: grayscale;
+    color: #ffffff;
+
+    /* @apply tw:overflow-hidden; */
+    overflow: hidden;
+  }
+
+  /* Make your window draggable but if there are button then remove the draggable */
+  /* property */
+  header {
+    -webkit-app-region: drag;
+  }
+
+  button {
+    -webkit-app-region: no-drag;
+  }
+}
