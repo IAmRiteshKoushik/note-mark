@@ -3,20 +3,22 @@
   "include": [
     "electron.vite.config.*",
     "src/main/**/*",
-    "src/preload/**/*",
+    "src/preload/*",
     "src/shared/**/*"
   ],
   "compilerOptions": {
     "composite": true,
-    "types": ["electron-vite/node"]
-  },
-  "baseUrl": ".",
-  "paths": {
-    "@/*": [
-      "src/main/*"
+    "types": [
+      "electron-vite/node"
     ],
-    "@shared/": [
-      "src/shared/*"
-    ]
+    "baseUrl": ".",
+    "paths": {
+      "@/*": [
+        "src/main/*"
+      ],
+      "@shared/*": [
+        "src/shared/*"
+      ]
+    }
   }
 }
